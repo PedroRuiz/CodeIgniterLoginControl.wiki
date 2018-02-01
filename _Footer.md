@@ -1,2 +1,1 @@
-GitHub @pedroruiz
-Twitter @pedroruizhidalg
+**Twitter** @pedroruizhidalg
